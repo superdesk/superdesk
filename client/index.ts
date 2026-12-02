@@ -1,4 +1,4 @@
-import {startApp} from 'superdesk-core/scripts/index';
+import {startApp} from 'superdesk-core/scripts';
 
 setTimeout(() => {
     startApp(
