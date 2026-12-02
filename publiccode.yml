@@ -4,8 +4,8 @@ name: "Superdesk"
 url: "https://github.com/superdesk/superdesk"
 landingURL: "https://www.superdesk.org/"
 
-softwareVersion: "3.5"
-releaseDate: "2026-07-14"
+softwareVersion: "3.6"
+releaseDate: "2026-12-02"
 
 platforms:
   - "web"
