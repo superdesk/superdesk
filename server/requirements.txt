@@ -123,7 +123,7 @@ elasticsearch[async]==7.17.13
     # via
     #   eve-elastic
     #   superdesk-core
-eve @ git+https://github.com/superdesk/eve@1cc21d9f831479642abd6d060c836b01ff8f0472
+eve @ git+https://github.com/superdesk/eve@4b5887726742ee5cd763953602f301eca64eecc4
     # via superdesk-core
 eve-elastic @ git+https://github.com/superdesk/eve-elastic@8d1c3c4818a39f3e35037fc4ca723041285da80f
     # via superdesk-core
