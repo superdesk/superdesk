@@ -1,7 +1,8 @@
 rest: hypercorn -c file:hypercorn_config.py wsgi:application
 wamp: python3 -u ws.py
-work: celery -A worker worker
+work: celery -A worker worker -X "${SUPERDESK_CELERY_PREFIX}media" --concurrency=2
 beat: celery -A worker beat
 capi: hypercorn -c file:hypercorn_config.py content_api.wsgi:application
 papi: hypercorn -c file:hypercorn_config.py prod_api.wsgi:application
 #highcharts: python3 -u -m analytics.reports.highcharts_server
+work_media: celery -A worker worker -Q "${SUPERDESK_CELERY_PREFIX}media" -n "media@%h" --concurrency=2 --loglevel=INFO
