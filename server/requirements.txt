@@ -117,7 +117,7 @@ deepdiff==9.1.0
     # via superdesk-planning
 dnspython==2.9.2
     # via pymongo
-draftjs-exporter[lxml]==5.2.0
+draftjs-exporter[lxml]==7.3.1
     # via superdesk-core
 elasticsearch[async]==7.17.13
     # via
