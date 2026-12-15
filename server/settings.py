@@ -248,3 +248,8 @@ DEFAULT_TIMEZONE = env("DEFAULT_TIMEZONE", "Europe/London")
 
 # Derived above from settings this block changes.
 RUNDOWNS_TIMEZONE = DEFAULT_TIMEZONE
+
+# Fireq sets both values to a week in the environment, which deletes the seeded demo content a week after it is
+# published. The demo has to keep its content between sales meetings that are weeks apart.
+CONTENT_EXPIRY_MINUTES = 0
+PUBLISHED_CONTENT_EXPIRY_MINUTES = 0
